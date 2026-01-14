@@ -1,8 +1,8 @@
 I’m @HarlesInCharge 
 I consider myself an  artist, creator and mind expander. 
 
-
-Go with love and embrace the chaos. 
+Go with love, embrace the chaos. Learning as I go, supporting
+where and when I can. 
 
 Unpredictable as to appear random,
  owing to great sensitivity to small changes in conditions.
@@ -11,7 +11,7 @@ Enjoying processes,
 
 I like to play and create music -  
  Blue light frequencies,
-for the  
+for   
  Worshippers of the Weird. 
 
 
